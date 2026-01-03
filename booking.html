@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Travel | TradeShow Travel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-plane"></i>
+                <h1>TradeShow Travel</h1>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html" class="btn active">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Book Your Trade Show Travel</h1>
+            <ul class="breadcrumb">
+                <li><a href="index.html">Home</a></li>
+                <li>Book Now</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Booking Content -->
+    <div class="page-content">
+        <div class="container">
+            <div class="booking-form-container">
+                <div class="booking-header">
+                    <h2>What would you like to book?</h2>
+                    <p>Select a service below and fill out the specific form</p>
+                </div>
+
+                <!-- Service Selection -->
+                <div class="service-selection">
+                    <div class="service-options">
+                        <div class="service-option active" data-service="hotel">
+                            <div class="service-icon">
+                                <i class="fas fa-hotel"></i>
+                            </div>
+                            <h4>Hotel Only</h4>
+                            <p>Book accommodation near trade show venues</p>
+                        </div>
+                        <div class="service-option" data-service="flight">
+                            <div class="service-icon">
+                                <i class="fas fa-plane"></i>
+                            </div>
+                            <h4>Flight Only</h4>
+                            <p>Book flights to trade show destinations</p>
+                        </div>
+                        <div class="service-option" data-service="transfer">
+                            <div class="service-icon">
+                                <i class="fas fa-car"></i>
+                            </div>
+                            <h4>Airport Transfer</h4>
+                            <p>Book ground transportation</p>
+                        </div>
+                        <div class="service-option" data-service="package">
+                            <div class="service-icon">
+                                <i class="fas fa-suitcase"></i>
+                            </div>
+                            <h4>Hotel + Flight Package</h4>
+                            <p>Complete travel package</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotel Booking Form -->
+                <form id="hotelForm" class="booking-form active" action="https://formsubmit.co/info@exhibistay.online" method="POST">
+                    <input type="hidden" name="_subject" value="New Hotel Booking Request - Exhibistay">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
+                    
+                    <div class="form-header">
+                        <h3><i class="fas fa-hotel"></i> Hotel Booking Request</h3>
+                        <p>Get the best rates for hotels near exhibition centers</p>
+                    </div>
+
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h4>Personal Information</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="hotelName">Full Name *</label>
+                                <input type="text" id="hotelName" name="Full Name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="hotelEmail">Email *</label>
+                                <input type="email" id="hotelEmail" name="Email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="hotelPhone">Phone *</label>
+                                <input type="tel" id="hotelPhone" name="Phone" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="hotelCompany">Company</label>
+                                <input type="text" id="hotelCompany" name="Company" class="form-control">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trade Show Information -->
+                    <div class="form-section">
+                        <h4>Trade Show Details</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="hotelTradeShow">Trade Show *</label>
+                                <select id="hotelTradeShow" name="Trade Show" class="form-control" required>
+                                    <option value="">Select Trade Show</option>
+                                    <option value="CES - Las Vegas">CES - Las Vegas</option>
+                                    <option value="MEDICA - Düsseldorf">MEDICA - Düsseldorf</option>
+                                    <option value="Milano Fashion Week">Milano Fashion Week</option>
+                                    <option value="GITEX - Dubai">GITEX - Dubai</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="hotelTravelers">Number of Guests *</label>
+                                <select id="hotelTravelers" name="Number of Guests" class="form-control" required>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5+">5+ Guests</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hotel Preferences -->
+                    <div class="form-section">
+                        <h4>Hotel Preferences</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkIn">Check-in Date *</label>
+                                <input type="date" id="checkIn" name="Check-in Date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="checkOut">Check-out Date *</label>
+                                <input type="date" id="checkOut" name="Check-out Date" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="hotelBudget">Budget (per night)</label>
+                                <select id="hotelBudget" name="Budget Range" class="form-control">
+                                    <option value="$100 - $200">$100 - $200</option>
+                                    <option value="$200 - $300">$200 - $300</option>
+                                    <option value="$300 - $500">$300 - $500</option>
+                                    <option value="$500+">$500+</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="roomType">Room Type</label>
+                                <select id="roomType" name="Room Type" class="form-control">
+                                    <option value="Single Room">Single Room</option>
+                                    <option value="Double Room">Double Room</option>
+                                    <option value="Twin Room">Twin Room</option>
+                                    <option value="Suite">Suite</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="hotelLocation">Preferred Location</label>
+                            <select id="hotelLocation" name="Preferred Location" class="form-control">
+                                <option value="Walking distance to venue">Walking distance to venue</option>
+                                <option value="City center">City center</option>
+                                <option value="Near airport">Near airport</option>
+                                <option value="No preference">No preference</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Special Requests -->
+                    <div class="form-section">
+                        <h4>Special Requests</h4>
+                        <div class="form-group">
+                            <label for="hotelRequests">Additional Requirements</label>
+                            <textarea id="hotelRequests" name="Special Requests" class="form-control" rows="3" placeholder="Any special requirements..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-large">
+                            <i class="fas fa-hotel"></i>
+                            Request Hotel Quote
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Flight Booking Form -->
+                <form id="flightForm" class="booking-form" action="https://formsubmit.co/info@exhibistay.online" method="POST">
+                    <input type="hidden" name="_subject" value="New Flight Booking Request - Exhibistay">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
+                    
+                    <div class="form-header">
+                        <h3><i class="fas fa-plane"></i> Flight Booking Request</h3>
+                        <p>Get the best flight deals to trade show destinations</p>
+                    </div>
+
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h4>Personal Information</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="flightName">Full Name *</label>
+                                <input type="text" id="flightName" name="Full Name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="flightEmail">Email *</label>
+                                <input type="email" id="flightEmail" name="Email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="flightPhone">Phone *</label>
+                                <input type="tel" id="flightPhone" name="Phone" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="flightCompany">Company</label>
+                                <input type="text" id="flightCompany" name="Company" class="form-control">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flight Details -->
+                    <div class="form-section">
+                        <h4>Flight Details</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="departureCity">Departure City *</label>
+                                <input type="text" id="departureCity" name="Departure City" class="form-control" required placeholder="e.g., New York">
+                            </div>
+                            <div class="form-group">
+                                <label for="destinationCity">Destination City *</label>
+                                <input type="text" id="destinationCity" name="Destination City" class="form-control" required placeholder="e.g., Las Vegas">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="departureDate">Departure Date *</label>
+                                <input type="date" id="departureDate" name="Departure Date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="returnDate">Return Date *</label>
+                                <input type="date" id="returnDate" name="Return Date" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="flightTravelers">Number of Travelers *</label>
+                                <select id="flightTravelers" name="Number of Travelers" class="form-control" required>
+                                    <option value="1">1 Traveler</option>
+                                    <option value="2">2 Travelers</option>
+                                    <option value="3">3 Travelers</option>
+                                    <option value="4">4 Travelers</option>
+                                    <option value="5+">5+ Travelers</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="flightClass">Preferred Class</label>
+                                <select id="flightClass" name="Flight Class" class="form-control">
+                                    <option value="Economy">Economy</option>
+                                    <option value="Premium Economy">Premium Economy</option>
+                                    <option value="Business Class">Business Class</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trade Show Information -->
+                    <div class="form-section">
+                        <h4>Trade Show Information</h4>
+                        <div class="form-group">
+                            <label for="flightTradeShow">Trade Show Name</label>
+                            <input type="text" id="flightTradeShow" name="Trade Show" class="form-control" placeholder="Which trade show are you attending?">
+                        </div>
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-large">
+                            <i class="fas fa-plane"></i>
+                            Request Flight Quote
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Airport Transfer Form -->
+                <form id="transferForm" class="booking-form" action="https://formsubmit.co/info@exhibistay.online" method="POST">
+                    <input type="hidden" name="_subject" value="New Airport Transfer Request - Exhibistay">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
+                    
+                    <div class="form-header">
+                        <h3><i class="fas fa-car"></i> Airport Transfer Request</h3>
+                        <p>Book comfortable ground transportation</p>
+                    </div>
+
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h4>Personal Information</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="transferName">Full Name *</label>
+                                <input type="text" id="transferName" name="Full Name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="transferEmail">Email *</label>
+                                <input type="email" id="transferEmail" name="Email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="transferPhone">Phone *</label>
+                                <input type="tel" id="transferPhone" name="Phone" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="transferFlight">Flight Number</label>
+                                <input type="text" id="transferFlight" name="Flight Number" class="form-control" placeholder="e.g., BA123">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Transfer Details -->
+                    <div class="form-section">
+                        <h4>Transfer Details</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="transferType">Transfer Type *</label>
+                                <select id="transferType" name="Transfer Type" class="form-control" required>
+                                    <option value="Airport to Hotel">Airport to Hotel</option>
+                                    <option value="Hotel to Airport">Hotel to Airport</option>
+                                    <option value="Round Trip">Round Trip</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="transferDate">Transfer Date *</label>
+                                <input type="date" id="transferDate" name="Transfer Date" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="transferTime">Transfer Time *</label>
+                                <input type="time" id="transferTime" name="Transfer Time" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="transferPassengers">Number of Passengers *</label>
+                                <select id="transferPassengers" name="Number of Passengers" class="form-control" required>
+                                    <option value="1">1 Passenger</option>
+                                    <option value="2">2 Passengers</option>
+                                    <option value="3">3 Passengers</option>
+                                    <option value="4">4 Passengers</option>
+                                    <option value="5+">5+ Passengers</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="pickupLocation">Pickup Location *</label>
+                                <input type="text" id="pickupLocation" name="Pickup Location" class="form-control" required placeholder="Airport or Hotel name">
+                            </div>
+                            <div class="form-group">
+                                <label for="dropoffLocation">Drop-off Location *</label>
+                                <input type="text" id="dropoffLocation" name="Drop-off Location" class="form-control" required placeholder="Hotel or Airport name">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-large">
+                            <i class="fas fa-car"></i>
+                            Request Transfer
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Package Form -->
+                <form id="packageForm" class="booking-form" action="https://formsubmit.co/info@exhibistay.online" method="POST">
+                    <input type="hidden" name="_subject" value="New Hotel + Flight Package Request - Exhibistay">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://exhibistay.online/thankyou.html">
+                    
+                    <div class="form-header">
+                        <h3><i class="fas fa-suitcase"></i> Hotel + Flight Package</h3>
+                        <p>Complete travel package for your trade show</p>
+                    </div>
+
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h4>Personal Information</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="packageName">Full Name *</label>
+                                <input type="text" id="packageName" name="Full Name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="packageEmail">Email *</label>
+                                <input type="email" id="packageEmail" name="Email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="packagePhone">Phone *</label>
+                                <input type="tel" id="packagePhone" name="Phone" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="packageCompany">Company</label>
+                                <input type="text" id="packageCompany" name="Company" class="form-control">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Travel Details -->
+                    <div class="form-section">
+                        <h4>Travel Details</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="packageDeparture">Departure City *</label>
+                                <input type="text" id="packageDeparture" name="Departure City" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="packageDestination">Destination City *</label>
+                                <input type="text" id="packageDestination" name="Destination City" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="packageCheckIn">Check-in Date *</label>
+                                <input type="date" id="packageCheckIn" name="Check-in Date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="packageCheckOut">Check-out Date *</label>
+                                <input type="date" id="packageCheckOut" name="Check-out Date" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="packageTravelers">Number of Travelers *</label>
+                                <select id="packageTravelers" name="Number of Travelers" class="form-control" required>
+                                    <option value="1">1 Traveler</option>
+                                    <option value="2">2 Travelers</option>
+                                    <option value="3">3 Travelers</option>
+                                    <option value="4">4 Travelers</option>
+                                    <option value="5+">5+ Travelers</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="packageTradeShow">Trade Show *</label>
+                                <input type="text" id="packageTradeShow" name="Trade Show" class="form-control" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Preferences -->
+                    <div class="form-section">
+                        <h4>Preferences</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="packageHotelBudget">Hotel Budget (per night)</label>
+                                <select id="packageHotelBudget" name="Hotel Budget" class="form-control">
+                                    <option value="$100 - $200">$100 - $200</option>
+                                    <option value="$200 - $300">$200 - $300</option>
+                                    <option value="$300 - $500">$300 - $500</option>
+                                    <option value="$500+">$500+</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="packageFlightClass">Flight Class</label>
+                                <select id="packageFlightClass" name="Flight Class" class="form-control">
+                                    <option value="Economy">Economy</option>
+                                    <option value="Premium Economy">Premium Economy</option>
+                                    <option value="Business Class">Business Class</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="includeTransfer" name="Include Airport Transfer" value="Yes">
+                                <span class="checkmark"></span>
+                                Include Airport Transfer
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-large">
+                            <i class="fas fa-suitcase"></i>
+                            Request Package Quote
+                        </button>
+                        <p class="form-note">Save up to 30% when booking hotel + flight together!</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+     <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Exhibistay</h3>
+                    <p>Your trusted partner for unforgettable travel experiences around the world.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Flight Booking</a></li>
+                        <li><a href="services.html">Hotel Reservations</a></li>
+                        <li><a href="services.html">Airport Transfers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 6 Haymarket, St James's, London SW1Y 4RF, United Kingdom</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@exhibistay.online</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Exhibistay. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
